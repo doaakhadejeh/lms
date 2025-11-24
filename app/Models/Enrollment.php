@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Enrollment extends Model
+{
+    use HasFactory;
+    protected $fillable = [
+        'enrolled_at',
+        'user_id',
+        'course_id',
+        'status',
+    ];
+}
